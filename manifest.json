@@ -1,0 +1,17 @@
+{
+  "short_name": "ZenClock",
+  "name": "ZenClock AI Dashboard",
+  "description": "A beautiful, desktop-widget style clock with integrated AI-powered planning and note-taking capabilities.",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2098/2098586.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "orientation": "landscape",
+  "theme_color": "#0f172a",
+  "background_color": "#0f172a"
+}
